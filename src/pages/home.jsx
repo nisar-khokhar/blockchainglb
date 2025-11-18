@@ -641,6 +641,9 @@ const Home = () => {
             "Character_09.glb",
             "Character_10.glb",
             "Character_11.glb",
+            "Character_1.glb",
+            "Character_2.glb",
+            "Character_3.glb",
           ];
 
           const loadPromises = characterFiles.map((fileName, index) => {
